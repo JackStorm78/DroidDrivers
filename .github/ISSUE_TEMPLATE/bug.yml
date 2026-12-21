@@ -1,0 +1,23 @@
+name: Bug / Error
+description: Report an unexpected behavior in the lookup, catalog or website.
+title: "[Bug] "
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Platform and version / Plataforma y versión
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps / Cómo reproducirlo
+      description: Use a public USB ID. No credentials or raw logs. Usa un ID USB público sin datos de red.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed behavior / Resultado esperado y observado
+    validations:
+      required: true

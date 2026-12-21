@@ -1,0 +1,56 @@
+name: Hardware report / Prueba física
+description: Share a USB result, including partial or failed tests. Se aceptan resultados parciales.
+title: "[Hardware] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        No root needed. Do not attach logs or screenshots.
+        Sin root. Omite claves, SSID, MAC, IP, números de serie y capturas.
+  - type: input
+    id: usb
+    attributes:
+      label: USB VID:PID
+      placeholder: "2357:0109"
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Adapter and hardware revision / Adaptador y revisión
+  - type: input
+    id: device
+    attributes:
+      label: Phone, Android and kernel version / Teléfono, Android y kernel
+      placeholder: "miro, Android 17, 6.6.118"
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Last observed stage / Último paso observado
+      options:
+        - Catalog only / Solo catálogo
+        - Missing or restricted USB / USB ausente o restringido
+        - USB detected / USB detectado
+        - Driver bound / Controlador enlazado
+        - Associated / Asociación Wi-Fi
+        - IPv4 assigned / IPv4 asignada
+        - Internet validated / Internet validado
+        - Default network / Red predeterminada
+    validations:
+      required: true
+  - type: textarea
+    id: findings
+    attributes:
+      label: Steps and result / Pasos y resultado
+      description: Include driver, version, band and what remains unknown. Indica controlador, versión, banda y qué falta comprobar.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy / Privacidad
+      options:
+        - label: No personal or network identifiers included / Omití datos personales y de red
+          required: true

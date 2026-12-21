@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Consulta 539 identificadores USB y 14 controladores de Wi-Fi para Android. Datos abiertos del proyecto Android USB WiFi.">
+<title>Android USB WiFi · Catálogo OTG</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="catalog.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><nav class="wrap"><strong><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Android USB WiFi</strong>
+<div><a href="#test" data-en="Field test">Prueba real</a><button id="language" type="button" lang="en">English</button></div></nav></header>
+<main>
+<section class="hero"><div class="wrap lead">
+<div><div class="eyebrow">TERMUX &nbsp; / &nbsp; USB OTG</div>
+<h1 data-en="Which driver matches your Wi-Fi adapter?">¿Qué controlador usa tu adaptador Wi-Fi?</h1>
+<p data-en="Look up the USB ID before testing it on Android. A driver match alone cannot confirm that a phone will connect.">Busca el ID USB antes de probarlo en Android. Que exista un controlador no garantiza que tu teléfono se conecte.</p></div>
+<div class="diagram" aria-hidden="true">
+<svg viewBox="0 0 360 220" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#3c5d76" stroke-width="1.2"><path d="M19 188H345M19 38H214M47 18V205M320 18V205" stroke-dasharray="3 6"/></g>
+<g transform="translate(15 12)"><rect x="29" y="7" width="98" height="171" rx="17" fill="#122d42"/><path d="M62 16h32M66 167h24"/><rect x="37" y="25" width="82" height="132" rx="7" fill="#0c202f"/>
+<g stroke="#67f5ca" stroke-width="6"><path d="M58 105v-9M71 105V85M84 105V74M97 105V63"/></g>
+<path d="M78 179v6q0 15 15 15h69q16 0 16-15v-42q0-16 16-16h7" stroke-width="5"/>
+<rect x="201" y="107" width="39" height="40" rx="4" fill="#193b50"/><path d="M240 112h29v30h-29M254 120v2m0 10v2"/>
+<rect x="269" y="98" width="54" height="58" rx="9" fill="#27536c"/><path d="M279 110v34M304 126v2" stroke="#67f5ca" stroke-width="4"/>
+<g stroke="#67f5ca" stroke-width="5"><path d="M255 52q40-36 80 0M268 66q27-24 54 0M281 79q14-12 28 0"/><circle cx="295" cy="88" r="1.5"/></g>
+</g></svg></div>
+</div></section>
+<section class="wrap finder" aria-label="USB">
+<div class="panel">
+<label for="q" data-en="USB ID, chipset or driver">ID USB, chipset o controlador</label>
+<div class="search"><input type="search" id="q" placeholder="2357:0109, MT7612U, rtl8xxxu…" autocomplete="off" maxlength="64" spellcheck="false">
+<button type="button" id="clear" data-en="Clear">Limpiar</button></div>
+<div class="filters"><button type="button" data-key="2357:0109">2357:0109</button><button type="button" data-key="0e8d:7612">0e8d:7612</button><button type="button" data-key="8822">8822</button>
+<details><summary data-en="Where is my ID?">¿Dónde veo el ID?</summary><p data-en="In a USB device viewer, look for the four hexadecimal digits of Vendor ID and Product ID. Join them with a colon. A name or serial number is not enough.">En un visor de dispositivos USB busca los cuatro dígitos hexadecimales de Vendor ID y Product ID. Únelos con dos puntos. No necesitas el número de serie.</p></details></div>
+</div>
+<div class="results"><h2 id="count" aria-live="polite"></h2><button id="copy" type="button" data-en="Copy ID link">Copiar enlace del ID</button></div>
+<div id="notice" role="status"></div>
+<div class="table"><div class="row heading"><span>ID USB</span><span data-en="Chipset / family">Chipset / familia</span><span data-en="Driver">Controlador</span><span data-en="Evidence">Evidencia</span></div>
+<div id="rows"></div></div>
+<div class="paging"><button id="prev" type="button" data-en="Previous">Anterior</button><span id="page"></span><button id="next" type="button" data-en="Next">Siguiente</button></div>
+</section>
+<section class="wrap info" id="test">
+<div><div class="eyebrow" data-en="FIELD TEST  /  V3">PRUEBA FÍSICA &nbsp; / &nbsp; V3</div>
+<h2>TP-Link 2357:0109</h2><p data-en="On a rooted miro phone, rtl8xxxu connected over WPA2 at 2.4 GHz. Android assigned an IPv4 address, validated Internet access and selected the USB connection as the default.">En un teléfono miro con root, rtl8xxxu se conectó por WPA2 a 2.4 GHz. Android asignó una IPv4, validó Internet y eligió el adaptador USB como red predeterminada.</p>
+<code>Android 17 · Linux 6.6.118 · eth7</code>
+<p data-en="This result applies to the original v3 setup. The v4 manager and 5 GHz still need hardware tests.">El resultado corresponde al montaje original v3. Quedan pendientes las pruebas físicas del gestor v4 y de 5 GHz.</p></div>
+<div><div class="eyebrow" data-en="OPEN DATA">DATOS ABIERTOS</div>
+<h2 data-en="Have another adapter?">¿Tienes otro adaptador?</h2>
+<p data-en="Try the offline lookup in Termux. It reads local data without root. To contribute, document the ID, phone model, Android version, kernel and the last step that worked. Omit network names, addresses and credentials.">Prueba el buscador local en Termux sin root. Para colaborar, documenta el ID, modelo, versión de Android, kernel y último paso que funcionó. Omite nombres de red, direcciones y contraseñas.</p>
+<a class="download" href="otgwifi.zip" download data-en="Download offline lookup">Descargar buscador local</a>
+<p class="fine" data-en="Python 3.9+ · GPL-2.0-only · No kernel modules">Python 3.9+ · GPL-2.0-only · Sin módulos del kernel</p></div>
+</section>
+</main>
+<footer><div class="wrap"><b>Android USB WiFi</b> <span data-en="Local search · No automatic reports">Búsqueda local · Sin envío automático de informes</span><a href="https://github.com/JackStorm78" rel="noopener">JackStorm78 · GitHub</a></div></footer>
+</body></html>

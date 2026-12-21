@@ -1,5 +1,10 @@
 # Progress / Avances
 
+## DroidDrivers · main · 2026-12-21
+
+- Added a local USB interface inventory, driver binding checks and five synthetic tests.
+- Inventario USB local con clases de interfaz y diagnóstico de acceso limitado. Sin instalación de módulos.
+
 ## 0.1.0 · 2026-12-21
 
 - Released a bilingual USB catalog with local search, shareable ID links and an offline Python download.

@@ -1,4 +1,4 @@
-# Android USB WiFi · Offline lookup / Consulta local
+# DroidDrivers · Offline lookup / Consulta local
 
 Python 3.9+ · GPL-2.0-only · https://github.com/JackStorm78
 
@@ -11,6 +11,7 @@ comandos desde la carpeta otgwifi. En Linux puedes usar python3.
     python -I -S otgwifi.py 2357:0109
     python -I -S otgwifi.py 0e8d:7612 --json
     python -I -S otgwifi.py --detect
+    python -I -S otgwifi.py --inventory
 
 Optional shortcut in standard Termux / Atajo opcional en Termux estándar
 

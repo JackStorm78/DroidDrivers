@@ -56,7 +56,7 @@ function render() {
 }
 function translate() {
   document.documentElement.lang = english ? "en" : "es";
-  document.title = "Android USB WiFi · " + pick("Catálogo OTG","OTG catalog");
+  document.title = "DroidDrivers · " + pick("Catálogo OTG","OTG catalog");
   document.querySelectorAll("[data-en]").forEach(node => {
     if (!node.dataset.es) node.dataset.es = node.textContent;
     node.textContent = pick(node.dataset.es,node.dataset.en);

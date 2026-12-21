@@ -1,8 +1,8 @@
-# Android USB WiFi
+# DroidDrivers
 
-[![Tests](https://github.com/JackStorm78/android-usb-wifi/actions/workflows/tests.yml/badge.svg)](https://github.com/JackStorm78/android-usb-wifi/actions/workflows/tests.yml) · [GPL-2.0-only](LICENSE) · [0.1.0](CHANGELOG.md)
+[![Tests](https://github.com/JackStorm78/DroidDrivers/actions/workflows/tests.yml/badge.svg)](https://github.com/JackStorm78/DroidDrivers/actions/workflows/tests.yml) · [GPL-2.0-only](LICENSE) · [0.1.0](CHANGELOG.md)
 
-**Find the driver behind a USB Wi-Fi adapter and check what has actually worked on Android.**
+**Identify USB interfaces on Android and check Wi-Fi driver matches offline.**
 
 [Search the catalog](https://android-usb-wifi.drawntiger64.chatgpt.site) · [Español](README.es.md) · [Field test](docs/field-test.md) · [Contribute](CONTRIBUTING.md) · [Changes](CHANGELOG.md)
 
@@ -15,6 +15,12 @@ When the built-in Wi-Fi on a phone became unreliable, a TP-Link adapter and an O
 | Five ambiguous IDs | Excluded from automatic selection |
 | Other adapters, 5 GHz and the v4 manager | Hardware testing needed |
 
+## Experimental USB inventory
+
+Plug in a USB accessory and run `python -I -S otgwifi.py --inventory` from this checkout. Add `--json` for a local report. Use main or the website download for this feature. The historical 0.1.0 ZIP preserves the original lookup.
+
+See each visible interface, its USB class, the bound Linux driver and potential Wi-Fi catalog matches. Bluetooth HCI, Ethernet ECM, audio and other descriptors are recognized. Usability on Android still requires a hardware test. [Roadmap and limits](docs/roadmap.md).
+
 ## Look up an adapter
 
 The public tool **identifies adapters**. It does not install drivers or connect a phone to Wi-Fi. It runs offline with Python 3.9+ and needs no root privileges.
@@ -23,8 +29,8 @@ The public tool **identifies adapters**. It does not install drivers or connect 
 # Termux
 pkg install git python
 cd ~
-git clone https://github.com/JackStorm78/android-usb-wifi.git
-cd android-usb-wifi
+git clone https://github.com/JackStorm78/DroidDrivers.git
+cd DroidDrivers
 python -I -S otgwifi.py 2357:0109
 ```
 
@@ -51,9 +57,9 @@ The [miro lab](lab/miro/README.md) preserves the original connection managers, U
 
 ## Help verify a second setup
 
-**Open tasks** · [Reproduce the TP-Link result](https://github.com/JackStorm78/android-usb-wifi/issues/1) · [Test composite USB interfaces](https://github.com/JackStorm78/android-usb-wifi/issues/2) · [Improve Android detection messages](https://github.com/JackStorm78/android-usb-wifi/issues/3)
+**Open tasks** · [Reproduce the TP-Link result](https://github.com/JackStorm78/DroidDrivers/issues/1) · [Test composite USB interfaces](https://github.com/JackStorm78/DroidDrivers/issues/2) · [Improve Android detection messages](https://github.com/JackStorm78/DroidDrivers/issues/3)
 
-The most useful next result is an independent test of **2357:0109** or a different revision with a documented USB ID. Failures are useful too. [Open a hardware report](https://github.com/JackStorm78/android-usb-wifi/issues/new?template=hardware.yml) or [add a reproducible case](CONTRIBUTING.md). Never post raw network logs.
+The most useful next result is an independent test of **2357:0109** or a different revision with a documented USB ID. Failures are useful too. [Open a hardware report](https://github.com/JackStorm78/DroidDrivers/issues/new?template=hardware.yml) or [add a reproducible case](CONTRIBUTING.md). Never post raw network logs.
 
 Run `bash tools/check.sh` for offline tests. To regenerate the static site, run `python3 tools/build_catalog.py` and `python3 tools/pack.py`, then open `web/index.html`. No network or hardware is required for tests.
 

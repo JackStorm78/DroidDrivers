@@ -1,10 +1,16 @@
-# Android USB WiFi
+# DroidDrivers
 
-[![Tests](https://github.com/JackStorm78/android-usb-wifi/actions/workflows/tests.yml/badge.svg)](https://github.com/JackStorm78/android-usb-wifi/actions/workflows/tests.yml) · [GPL-2.0-only](LICENSE) · [0.1.0](CHANGELOG.md)
+[![Tests](https://github.com/JackStorm78/DroidDrivers/actions/workflows/tests.yml/badge.svg)](https://github.com/JackStorm78/DroidDrivers/actions/workflows/tests.yml) · [GPL-2.0-only](LICENSE) · [0.1.0](CHANGELOG.md)
 
 [Buscador de adaptadores](https://android-usb-wifi.drawntiger64.chatgpt.site) · [English](README.md) · [Prueba física](docs/field-test.md) · [Cómo colaborar](CONTRIBUTING.md) · [Avances](CHANGELOG.md)
 
 El Wi-Fi interno de un teléfono fallaba. Con un adaptador TP-Link por OTG logramos que Android se conectara a la red y usara el USB como conexión principal. Este proyecto conserva el trabajo de ANTENA y permite averiguar qué controlador corresponde a cada adaptador.
+
+## Inventario USB experimental
+
+Conecta un accesorio por OTG y ejecuta `python -I -S otgwifi.py --inventory` desde la carpeta del proyecto. Agrega `--json` si necesitas un informe local. Esta función está en la rama principal y en la descarga web de DroidDrivers. El ZIP histórico 0.1.0 conserva el buscador original.
+
+El inventario distingue las interfaces de un mismo accesorio. Muestra la clase USB, el controlador que usa Linux y posibles coincidencias del catálogo Wi-Fi. Reconoce descriptores de Bluetooth HCI, Ethernet ECM, audio y otras clases. El funcionamiento en Android requiere una prueba aparte. [Plan y límites](docs/roadmap.md).
 
 ## Qué puedes usar hoy
 
@@ -13,8 +19,8 @@ El **buscador sin root** identifica adaptadores. Funciona sin Internet una vez d
 ```sh
 pkg install git python
 cd ~
-git clone https://github.com/JackStorm78/android-usb-wifi.git
-cd android-usb-wifi
+git clone https://github.com/JackStorm78/DroidDrivers.git
+cd DroidDrivers
 bash install.sh
 otgwifi 2357:0109
 ```
@@ -34,8 +40,8 @@ El [laboratorio](lab/miro/README.md) conserva el código de conexión, la selecc
 
 ## Cómo ayudar
 
-**Tareas abiertas** · [Repetir la prueba del TP-Link](https://github.com/JackStorm78/android-usb-wifi/issues/1) · [Probar interfaces USB compuestas](https://github.com/JackStorm78/android-usb-wifi/issues/2) · [Mejorar la detección en Android](https://github.com/JackStorm78/android-usb-wifi/issues/3)
+**Tareas abiertas** · [Repetir la prueba del TP-Link](https://github.com/JackStorm78/DroidDrivers/issues/1) · [Probar interfaces USB compuestas](https://github.com/JackStorm78/DroidDrivers/issues/2) · [Mejorar la detección en Android](https://github.com/JackStorm78/DroidDrivers/issues/3)
 
-[Documenta tu adaptador](https://github.com/JackStorm78/android-usb-wifi/issues/new?template=hardware.yml), incluso si solo lograste detectarlo. Puedes escribir en español. Omite nombres de red, direcciones, números de serie y claves. Para enviar una mejora consulta la [guía de contribución](CONTRIBUTING.md).
+[Documenta tu adaptador](https://github.com/JackStorm78/DroidDrivers/issues/new?template=hardware.yml), incluso si solo lograste detectarlo. Puedes escribir en español. Omite nombres de red, direcciones, números de serie y claves. Para enviar una mejora consulta la [guía de contribución](CONTRIBUTING.md).
 
 Las pruebas locales se ejecutan con `bash tools/check.sh`. El código propio se distribuye bajo [GPL-2.0-only](LICENSE). Los componentes externos conservan sus licencias y avisos.

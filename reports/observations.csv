@@ -1,0 +1,2 @@
+usb_id,device,android,kernel,driver,band,association,ipv4,validated,default_network,evidence
+2357:0109,miro,17,6.6.118,rtl8xxxu,2.4,yes,yes,yes,yes,docs/field-test.md

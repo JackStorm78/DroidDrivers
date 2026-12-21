@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.xz binary
+lab/miro/** linguist-vendored
+web/catalog.js linguist-generated

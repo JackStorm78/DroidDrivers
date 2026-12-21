@@ -1,0 +1,2930 @@
+{
+ "ids": {
+  "040d:3801": [
+   "ath9k_htc",
+   "usb:v040Dp3801d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:005e": [
+   "rt2500usb",
+   "usb:v0411p005Ed*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:0066": [
+   "rt2500usb",
+   "usb:v0411p0066d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:0067": [
+   "rt2500usb",
+   "usb:v0411p0067d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:008b": [
+   "rt2500usb",
+   "usb:v0411p008Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:0097": [
+   "rt2500usb",
+   "usb:v0411p0097d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:00d8": [
+   "rt73usb",
+   "usb:v0411p00D8d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:00d9": [
+   "rt73usb",
+   "usb:v0411p00D9d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:00e6": [
+   "rt73usb",
+   "usb:v0411p00E6d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:00e8": [
+   "rt2800usb",
+   "usb:v0411p00E8d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:00f4": [
+   "rt73usb",
+   "usb:v0411p00F4d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:0116": [
+   "rt73usb",
+   "usb:v0411p0116d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:0119": [
+   "rt73usb",
+   "usb:v0411p0119d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:0137": [
+   "rt73usb",
+   "usb:v0411p0137d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:0158": [
+   "rt2800usb",
+   "usb:v0411p0158d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:015d": [
+   "rt2800usb",
+   "usb:v0411p015Dd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:016f": [
+   "rt2800usb",
+   "usb:v0411p016Fd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:017f": [
+   "ath9k_htc",
+   "usb:v0411p017Fd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:0197": [
+   "ath9k_htc",
+   "usb:v0411p0197d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:01a2": [
+   "rt2800usb",
+   "usb:v0411p01A2d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:01a8": [
+   "rt2800usb",
+   "usb:v0411p01A8d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:01ee": [
+   "rt2800usb",
+   "usb:v0411p01EEd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:01fd": [
+   "rt2800usb",
+   "usb:v0411p01FDd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:0241": [
+   "rt2800usb",
+   "usb:v0411p0241d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0411:0253": [
+   "rt2800usb",
+   "usb:v0411p0253d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "043e:7a12": [
+   "rt2800usb",
+   "usb:v043Ep7A12d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "043e:7a13": [
+   "rt2800usb",
+   "usb:v043Ep7A13d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "043e:7a22": [
+   "rt2800usb",
+   "usb:v043Ep7A22d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "043e:7a32": [
+   "rt2800usb",
+   "usb:v043Ep7A32d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "043e:7a42": [
+   "rt2800usb",
+   "usb:v043Ep7A42d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0471:200a": [
+   "rt73usb",
+   "usb:v0471p200Ad*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0471:200f": [
+   "rt2800usb",
+   "usb:v0471p200Fd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0471:209e": [
+   "ath9k_htc",
+   "usb:v0471p209Ed*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0471:20dd": [
+   "rt2800usb",
+   "usb:v0471p20DDd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0471:2104": [
+   "rt2800usb",
+   "usb:v0471p2104d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0471:2180": [
+   "rt2800usb",
+   "usb:v0471p2180d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0471:2181": [
+   "rt2800usb",
+   "usb:v0471p2181d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0471:2182": [
+   "rt2800usb",
+   "usb:v0471p2182d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0471:7600": [
+   "mt76x2u",
+   "usb:v0471p7600d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "04bb:093d": [
+   "rt73usb",
+   "usb:v04BBp093Dd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "04bb:0944": [
+   "rt2800usb",
+   "usb:v04BBp0944d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "04bb:0945": [
+   "rt2800usb",
+   "usb:v04BBp0945d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "04bb:0947": [
+   "rt2800usb",
+   "usb:v04BBp0947d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "04bb:0948": [
+   "rt2800usb",
+   "usb:v04BBp0948d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "04bb:094e": [
+   "rt2800usb",
+   "usb:v04BBp094Ed*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "04bb:0951": [
+   "mt76x0u",
+   "usb:v04BBp0951d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "04ca:4605": [
+   "ath9k_htc",
+   "usb:v04CAp4605d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "04ca:8602": [
+   "rtw88_8822bu",
+   "usb:v04CAp8602d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "04da:1800": [
+   "rt2800usb",
+   "usb:v04DAp1800d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "04da:1801": [
+   "rt2800usb",
+   "usb:v04DAp1801d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "04da:23f6": [
+   "rt2800usb",
+   "usb:v04DAp23F6d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "04da:3904": [
+   "ath9k_htc",
+   "usb:v04DAp3904d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "04e8:2018": [
+   "rt2800usb",
+   "usb:v04E8p2018d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "04e8:4471": [
+   "rt73usb",
+   "usb:v04E8p4471d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "050d:1103": [
+   "rt2800usb",
+   "usb:v050Dp1103d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "050d:7051": [
+   "rt2500usb",
+   "usb:v050Dp7051d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "050d:705a": [
+   "rt73usb",
+   "usb:v050Dp705Ad*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "050d:8053": [
+   "rt2800usb",
+   "usb:v050Dp8053d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "050d:805c": [
+   "rt2800usb",
+   "usb:v050Dp805Cd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "050d:815c": [
+   "rt2800usb",
+   "usb:v050Dp815Cd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "050d:825a": [
+   "rt2800usb",
+   "usb:v050Dp825Ad*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "050d:825b": [
+   "rt2800usb",
+   "usb:v050Dp825Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "050d:905b": [
+   "rt73usb",
+   "usb:v050Dp905Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "050d:905c": [
+   "rt73usb",
+   "usb:v050Dp905Cd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "050d:935a": [
+   "rt2800usb",
+   "usb:v050Dp935Ad*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "050d:935b": [
+   "rt2800usb",
+   "usb:v050Dp935Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "050d:945b": [
+   "rt2800usb",
+   "usb:v050Dp945Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "056e:4008": [
+   "antena_n",
+   "usb:v056Ep4008d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "057c:8403": [
+   "ath9k_htc",
+   "usb:v057Cp8403d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "057c:8501": [
+   "rt2800usb",
+   "usb:v057Cp8501d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "057c:8502": [
+   "mt76x0u",
+   "usb:v057Cp8502d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "057c:8503": [
+   "mt76x2u",
+   "usb:v057Cp8503d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0586:3415": [
+   "rt73usb",
+   "usb:v0586p3415d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0586:3416": [
+   "rt2800usb",
+   "usb:v0586p3416d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0586:3418": [
+   "rt2800usb",
+   "usb:v0586p3418d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0586:341a": [
+   "rt2800usb",
+   "usb:v0586p341Ad*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0586:341e": [
+   "rt2800usb",
+   "usb:v0586p341Ed*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0586:3421": [
+   "rt2800usb",
+   "usb:v0586p3421d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0586:3425": [
+   "mt76x0u",
+   "usb:v0586p3425d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0586:343e": [
+   "rt2800usb",
+   "usb:v0586p343Ed*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0681:3c06": [
+   "rt2500usb",
+   "usb:v0681p3C06d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "06f8:e000": [
+   "rt2500usb",
+   "usb:v06F8pE000d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "06f8:e002": [
+   "rt73usb",
+   "usb:v06F8pE002d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "06f8:e010": [
+   "rt73usb",
+   "usb:v06F8pE010d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "06f8:e020": [
+   "rt73usb",
+   "usb:v06F8pE020d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0707:ee13": [
+   "rt2500usb",
+   "usb:v0707pEE13d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0769:11f3": [
+   "rt2500usb",
+   "usb:v0769p11F3d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0769:31f3": [
+   "rt73usb",
+   "usb:v0769p31F3d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0789:0162": [
+   "rt2800usb",
+   "usb:v0789p0162d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0789:0163": [
+   "rt2800usb",
+   "usb:v0789p0163d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0789:0164": [
+   "rt2800usb",
+   "usb:v0789p0164d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0789:0166": [
+   "rt2800usb",
+   "usb:v0789p0166d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0789:016b": [
+   "rt2800usb",
+   "usb:v0789p016Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0789:0170": [
+   "rt2800usb",
+   "usb:v0789p0170d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "079b:004b": [
+   "rt2500usb",
+   "usb:v079Bp004Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07aa:002e": [
+   "rt73usb",
+   "usb:v07AAp002Ed*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07aa:002f": [
+   "rt2800usb",
+   "usb:v07AAp002Fd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07aa:003c": [
+   "rt2800usb",
+   "usb:v07AAp003Cd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07aa:003f": [
+   "rt2800usb",
+   "usb:v07AAp003Fd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07b8:2770": [
+   "rt2800usb",
+   "usb:v07B8p2770d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07b8:2870": [
+   "rt2800usb",
+   "usb:v07B8p2870d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07b8:3070": [
+   "rt2800usb",
+   "usb:v07B8p3070d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07b8:3071": [
+   "rt2800usb",
+   "usb:v07B8p3071d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07b8:3072": [
+   "rt2800usb",
+   "usb:v07B8p3072d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07b8:7610": [
+   "mt76x0u",
+   "usb:v07B8p7610d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07b8:8179": [
+   "antena_n",
+   "usb:v07B8p8179d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "07b8:9271": [
+   "ath9k_htc",
+   "usb:v07B8p9271d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07b8:b21b": [
+   "rt73usb",
+   "usb:v07B8pB21Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07b8:b21c": [
+   "rt73usb",
+   "usb:v07B8pB21Cd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07b8:b21d": [
+   "rt73usb",
+   "usb:v07B8pB21Dd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07b8:b21e": [
+   "rt73usb",
+   "usb:v07B8pB21Ed*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07b8:b21f": [
+   "rt73usb",
+   "usb:v07B8pB21Fd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07d1:3a10": [
+   "ath9k_htc",
+   "usb:v07D1p3A10d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07d1:3c03": [
+   "rt73usb",
+   "usb:v07D1p3C03d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07d1:3c04": [
+   "rt73usb",
+   "usb:v07D1p3C04d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07d1:3c06": [
+   "rt73usb",
+   "usb:v07D1p3C06d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07d1:3c07": [
+   "rt73usb",
+   "usb:v07D1p3C07d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07d1:3c09": [
+   "rt2800usb",
+   "usb:v07D1p3C09d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07d1:3c0a": [
+   "rt2800usb",
+   "usb:v07D1p3C0Ad*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07d1:3c0d": [
+   "rt2800usb",
+   "usb:v07D1p3C0Dd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07d1:3c0e": [
+   "rt2800usb",
+   "usb:v07D1p3C0Ed*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07d1:3c0f": [
+   "rt2800usb",
+   "usb:v07D1p3C0Fd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07d1:3c11": [
+   "rt2800usb",
+   "usb:v07D1p3C11d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07d1:3c13": [
+   "rt2800usb",
+   "usb:v07D1p3C13d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07d1:3c15": [
+   "rt2800usb",
+   "usb:v07D1p3C15d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07d1:3c16": [
+   "rt2800usb",
+   "usb:v07D1p3C16d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07d1:3c17": [
+   "rt2800usb",
+   "usb:v07D1p3C17d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "07fa:7712": [
+   "rt2800usb",
+   "usb:v07FAp7712d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0812:3101": [
+   "rt73usb",
+   "usb:v0812p3101d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "083a:6618": [
+   "rt2800usb",
+   "usb:v083Ap6618d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "083a:7511": [
+   "rt2800usb",
+   "usb:v083Ap7511d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "083a:7512": [
+   "rt2800usb",
+   "usb:v083Ap7512d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "083a:7522": [
+   "rt2800usb",
+   "usb:v083Ap7522d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "083a:8522": [
+   "rt2800usb",
+   "usb:v083Ap8522d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "083a:a618": [
+   "rt2800usb",
+   "usb:v083ApA618d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "083a:a701": [
+   "rt2800usb",
+   "usb:v083ApA701d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "083a:a702": [
+   "rt2800usb",
+   "usb:v083ApA702d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "083a:a703": [
+   "rt2800usb",
+   "usb:v083ApA703d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "083a:a704": [
+   "ath9k_htc",
+   "usb:v083ApA704d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "083a:b511": [
+   "rt2800usb",
+   "usb:v083ApB511d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "083a:b512": [
+   "rt2800usb",
+   "usb:v083ApB512d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "083a:b522": [
+   "rt2800usb",
+   "usb:v083ApB522d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0846:9012": [
+   "rt2800usb",
+   "usb:v0846p9012d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0846:9013": [
+   "rt2800usb",
+   "usb:v0846p9013d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0846:9018": [
+   "ath9k_htc",
+   "usb:v0846p9018d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0846:9019": [
+   "rt2800usb",
+   "usb:v0846p9019d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0846:9030": [
+   "ath9k_htc",
+   "usb:v0846p9030d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0846:9053": [
+   "mt76x2u",
+   "usb:v0846p9053d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0846:9055": [
+   "rtw88_8822bu",
+   "usb:v0846p9055d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0846:9060": [
+   "mt7921u",
+   "usb:v0846p9060d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0846:9065": [
+   "mt7921u",
+   "usb:v0846p9065d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "08dd:0120": [
+   "rt73usb",
+   "usb:v08DDp0120d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0930:0a07": [
+   "rt2800usb",
+   "usb:v0930p0A07d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0930:0a08": [
+   "ath9k_htc",
+   "usb:v0930p0A08d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0b05:1706": [
+   "rt2500usb",
+   "usb:v0B05p1706d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0b05:1707": [
+   "rt2500usb",
+   "usb:v0B05p1707d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0b05:1723": [
+   "rt73usb",
+   "usb:v0B05p1723d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0b05:1724": [
+   "rt73usb",
+   "usb:v0B05p1724d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0b05:1731": [
+   "rt2800usb",
+   "usb:v0B05p1731d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0b05:1732": [
+   "rt2800usb",
+   "usb:v0B05p1732d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0b05:1742": [
+   "rt2800usb",
+   "usb:v0B05p1742d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0b05:1784": [
+   "rt2800usb",
+   "usb:v0B05p1784d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0b05:179d": [
+   "rt2800usb",
+   "usb:v0B05p179Dd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0b05:17ad": [
+   "rt2800usb",
+   "usb:v0B05p17ADd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0b05:17bc": [
+   "rt2800usb",
+   "usb:v0B05p17BCd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0b05:17d1": [
+   "mt76x0u",
+   "usb:v0B05p17D1d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0b05:17d3": [
+   "mt7601u",
+   "usb:v0B05p17D3d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0b05:17db": [
+   "mt76x0u",
+   "usb:v0B05p17DBd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0b05:17e8": [
+   "rt2800usb",
+   "usb:v0B05p17E8d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0b05:17eb": [
+   "mt76x2u",
+   "usb:v0B05p17EBd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0b05:180b": [
+   "mt76x2u",
+   "usb:v0B05p180Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0b05:1833": [
+   "mt76x2u",
+   "usb:v0B05p1833d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0b05:1841": [
+   "rtw88_8822bu",
+   "usb:v0B05p1841d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0b05:184c": [
+   "rtw88_8822bu",
+   "usb:v0B05p184Cd*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0b05:1870": [
+   "rtw88_8822bu",
+   "usb:v0B05p1870d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0b05:1874": [
+   "rtw88_8822bu",
+   "usb:v0B05p1874d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0b05:18f0": [
+   "antena_n",
+   "usb:v0B05p18F0d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0b05:18f1": [
+   "antena_n",
+   "usb:v0B05p18F1d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0b05:19aa": [
+   "rtw88_8822bu",
+   "usb:v0B05p19AAd*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:0179": [
+   "antena_n",
+   "usb:v0BDAp0179d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:0724": [
+   "antena_n",
+   "usb:v0BDAp0724d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:1724": [
+   "antena_n",
+   "usb:v0BDAp1724d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:2005": [
+   "antena_n",
+   "usb:v0BDAp2005d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:2006": [
+   "rtw88_8821cu",
+   "usb:v0BDAp2006d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:2102": [
+   "rtw88_8822bu",
+   "usb:v0BDAp2102d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:318b": [
+   "antena_n",
+   "usb:v0BDAp318Bd*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:8179": [
+   "antena_n",
+   "usb:v0BDAp8179d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:818b": [
+   "antena_n",
+   "usb:v0BDAp818Bd*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:8724": [
+   "antena_n",
+   "usb:v0BDAp8724d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:8731": [
+   "rtw88_8821cu",
+   "usb:v0BDAp8731d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:8811": [
+   "rtw88_8821cu",
+   "usb:v0BDAp8811d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:b711": [
+   "antena_n",
+   "usb:v0BDApB711d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:b720": [
+   "antena_n",
+   "usb:v0BDApB720d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:b812": [
+   "rtw88_8822bu",
+   "usb:v0BDApB812d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:b81a": [
+   "rtw88_8822bu",
+   "usb:v0BDApB81Ad*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:b820": [
+   "rtw88_8821cu",
+   "usb:v0BDApB820d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:b82b": [
+   "rtw88_8821cu",
+   "usb:v0BDApB82Bd*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:b82c": [
+   "rtw88_8822bu",
+   "usb:v0BDApB82Cd*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:c80c": [
+   "rtw88_8821cu",
+   "usb:v0BDApC80Cd*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:c811": [
+   "rtw88_8821cu",
+   "usb:v0BDApC811d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:c812": [
+   "rtw88_8822cu",
+   "usb:v0BDApC812d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:c820": [
+   "rtw88_8821cu",
+   "usb:v0BDApC820d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:c821": [
+   "rtw88_8821cu",
+   "usb:v0BDApC821d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:c82a": [
+   "rtw88_8821cu",
+   "usb:v0BDApC82Ad*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:c82b": [
+   "rtw88_8821cu",
+   "usb:v0BDApC82Bd*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:c82c": [
+   "rtw88_8822cu",
+   "usb:v0BDApC82Cd*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:c82e": [
+   "rtw88_8822cu",
+   "usb:v0BDApC82Ed*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:d723": [
+   "rtw88_8723du",
+   "usb:v0BDApD723d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:d820": [
+   "rtw88_8822cu",
+   "usb:v0BDApD820d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:d82b": [
+   "rtw88_8822cu",
+   "usb:v0BDApD82Bd*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:f179": [
+   "antena_n",
+   "usb:v0BDApF179d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:f192": [
+   "antena_n",
+   "usb:v0BDApF192d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0bda:ffef": [
+   "antena_n",
+   "usb:v0BDApFFEFd*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0cde:001c": [
+   "rt73usb",
+   "usb:v0CDEp001Cd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0cde:0022": [
+   "rt2800usb",
+   "usb:v0CDEp0022d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0cde:0025": [
+   "rt2800usb",
+   "usb:v0CDEp0025d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0cf3:1006": [
+   "ath9k_htc",
+   "usb:v0CF3p1006d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0cf3:7010": [
+   "ath9k_htc",
+   "usb:v0CF3p7010d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0cf3:7015": [
+   "ath9k_htc",
+   "usb:v0CF3p7015d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0cf3:9271": [
+   "ath9k_htc",
+   "usb:v0CF3p9271d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0cf3:b002": [
+   "ath9k_htc",
+   "usb:v0CF3pB002d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0cf3:b003": [
+   "ath9k_htc",
+   "usb:v0CF3pB003d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:3820": [
+   "rt2800usb",
+   "usb:v0DB0p3820d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:3821": [
+   "rt2800usb",
+   "usb:v0DB0p3821d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:3822": [
+   "rt2800usb",
+   "usb:v0DB0p3822d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:3870": [
+   "rt2800usb",
+   "usb:v0DB0p3870d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:3871": [
+   "rt2800usb",
+   "usb:v0DB0p3871d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:4600": [
+   "rt73usb",
+   "usb:v0DB0p4600d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:6861": [
+   "rt2500usb",
+   "usb:v0DB0p6861d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:6865": [
+   "rt2500usb",
+   "usb:v0DB0p6865d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:6869": [
+   "rt2500usb",
+   "usb:v0DB0p6869d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:6874": [
+   "rt73usb",
+   "usb:v0DB0p6874d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:6877": [
+   "rt73usb",
+   "usb:v0DB0p6877d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:6899": [
+   "rt2800usb",
+   "usb:v0DB0p6899d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:821a": [
+   "rt2800usb",
+   "usb:v0DB0p821Ad*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:822a": [
+   "rt2800usb",
+   "usb:v0DB0p822Ad*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:822b": [
+   "rt2800usb",
+   "usb:v0DB0p822Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:822c": [
+   "rt2800usb",
+   "usb:v0DB0p822Cd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:870a": [
+   "rt2800usb",
+   "usb:v0DB0p870Ad*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:871a": [
+   "rt2800usb",
+   "usb:v0DB0p871Ad*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:871b": [
+   "rt2800usb",
+   "usb:v0DB0p871Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:871c": [
+   "rt2800usb",
+   "usb:v0DB0p871Cd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:899a": [
+   "rt2800usb",
+   "usb:v0DB0p899Ad*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:a861": [
+   "rt73usb",
+   "usb:v0DB0pA861d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0db0:a874": [
+   "rt73usb",
+   "usb:v0DB0pA874d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:0017": [
+   "rt2800usb",
+   "usb:v0DF6p0017d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:0024": [
+   "rt73usb",
+   "usb:v0DF6p0024d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:0027": [
+   "rt73usb",
+   "usb:v0DF6p0027d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:002b": [
+   "rt2800usb",
+   "usb:v0DF6p002Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:002c": [
+   "rt2800usb",
+   "usb:v0DF6p002Cd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:002d": [
+   "rt2800usb",
+   "usb:v0DF6p002Dd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:002f": [
+   "rt73usb",
+   "usb:v0DF6p002Fd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:0039": [
+   "rt2800usb",
+   "usb:v0DF6p0039d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:003b": [
+   "rt2800usb",
+   "usb:v0DF6p003Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:003d": [
+   "rt2800usb",
+   "usb:v0DF6p003Dd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:003e": [
+   "rt2800usb",
+   "usb:v0DF6p003Ed*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:003f": [
+   "rt2800usb",
+   "usb:v0DF6p003Fd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:0040": [
+   "rt2800usb",
+   "usb:v0DF6p0040d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:0041": [
+   "rt2800usb",
+   "usb:v0DF6p0041d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:0042": [
+   "rt2800usb",
+   "usb:v0DF6p0042d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:0047": [
+   "rt2800usb",
+   "usb:v0DF6p0047d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:0048": [
+   "rt2800usb",
+   "usb:v0DF6p0048d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:0050": [
+   "rt2800usb",
+   "usb:v0DF6p0050d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:0051": [
+   "rt2800usb",
+   "usb:v0DF6p0051d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:005f": [
+   "rt2800usb",
+   "usb:v0DF6p005Fd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:0060": [
+   "rt2800usb",
+   "usb:v0DF6p0060d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:0062": [
+   "rt2800usb",
+   "usb:v0DF6p0062d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:0065": [
+   "rt2800usb",
+   "usb:v0DF6p0065d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:0066": [
+   "rt2800usb",
+   "usb:v0DF6p0066d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:0067": [
+   "rt2800usb",
+   "usb:v0DF6p0067d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:0068": [
+   "rt2800usb",
+   "usb:v0DF6p0068d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:006a": [
+   "rt2800usb",
+   "usb:v0DF6p006Ad*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:006e": [
+   "rt2800usb",
+   "usb:v0DF6p006Ed*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:0075": [
+   "mt76x0u",
+   "usb:v0DF6p0075d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:0076": [
+   "antena_n",
+   "usb:v0DF6p0076d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0df6:0079": [
+   "mt76x0u",
+   "usb:v0DF6p0079d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:90ac": [
+   "rt73usb",
+   "usb:v0DF6p90ACd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0df6:9712": [
+   "rt73usb",
+   "usb:v0DF6p9712d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0e66:0001": [
+   "rt2800usb",
+   "usb:v0E66p0001d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0e66:0003": [
+   "rt2800usb",
+   "usb:v0E66p0003d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0e66:0009": [
+   "rt2800usb",
+   "usb:v0E66p0009d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0e66:000b": [
+   "rt2800usb",
+   "usb:v0E66p000Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0e66:0013": [
+   "rt2800usb",
+   "usb:v0E66p0013d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0e66:0017": [
+   "rt2800usb",
+   "usb:v0E66p0017d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0e66:0018": [
+   "rt2800usb",
+   "usb:v0E66p0018d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0e66:0020": [
+   "rt2800usb",
+   "usb:v0E66p0020d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0e66:0021": [
+   "rt2800usb",
+   "usb:v0E66p0021d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0e66:0025": [
+   "rtw88_8822bu",
+   "usb:v0E66p0025d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0e8d:760a": [
+   "mt7601u",
+   "usb:v0E8Dp760Ad*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0e8d:760b": [
+   "mt7601u",
+   "usb:v0E8Dp760Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0e8d:7610": [
+   "mt76x0u",
+   "usb:v0E8Dp7610d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0e8d:7612": [
+   "mt76x2u",
+   "usb:v0E8Dp7612d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0e8d:7630": [
+   "mt76x0u",
+   "usb:v0E8Dp7630d*dc*dsc*dp*icFFisc02ipFFin*"
+  ],
+  "0e8d:7632": [
+   "mt76x2u",
+   "usb:v0E8Dp7632d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0e8d:7650": [
+   "mt76x0u",
+   "usb:v0E8Dp7650d*dc*dsc*dp*icFFisc02ipFFin*"
+  ],
+  "0e8d:7961": [
+   "mt7921u",
+   "usb:v0E8Dp7961d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "0eb0:9020": [
+   "rt2500usb",
+   "usb:v0EB0p9020d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0eb0:9021": [
+   "rt73usb",
+   "usb:v0EB0p9021d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0f88:3012": [
+   "rt2500usb",
+   "usb:v0F88p3012d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "0fe9:b307": [
+   "rt2800usb",
+   "usb:v0FE9pB307d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "100d:9031": [
+   "rt2800usb",
+   "usb:v100Dp9031d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1044:8001": [
+   "rt2500usb",
+   "usb:v1044p8001d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1044:8007": [
+   "rt2500usb",
+   "usb:v1044p8007d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1044:8008": [
+   "rt73usb",
+   "usb:v1044p8008d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1044:800a": [
+   "rt73usb",
+   "usb:v1044p800Ad*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1044:800b": [
+   "rt2800usb",
+   "usb:v1044p800Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1044:800d": [
+   "rt2800usb",
+   "usb:v1044p800Dd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "114b:0110": [
+   "rt2500usb",
+   "usb:v114Bp0110d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "129b:1828": [
+   "rt2800usb",
+   "usb:v129Bp1828d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1371:9022": [
+   "rt73usb",
+   "usb:v1371p9022d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1371:9032": [
+   "rt73usb",
+   "usb:v1371p9032d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13b1:000d": [
+   "rt2500usb",
+   "usb:v13B1p000Dd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13b1:0011": [
+   "rt2500usb",
+   "usb:v13B1p0011d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13b1:001a": [
+   "rt2500usb",
+   "usb:v13B1p001Ad*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13b1:0020": [
+   "rt73usb",
+   "usb:v13B1p0020d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13b1:0023": [
+   "rt73usb",
+   "usb:v13B1p0023d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13b1:0028": [
+   "rt73usb",
+   "usb:v13B1p0028d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13b1:002f": [
+   "rt2800usb",
+   "usb:v13B1p002Fd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13b1:0031": [
+   "rt2800usb",
+   "usb:v13B1p0031d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13b1:003b": [
+   "rt2800usb",
+   "usb:v13B1p003Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13b1:003e": [
+   "mt76x0u",
+   "usb:v13B1p003Ed*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13b1:0045": [
+   "rtw88_8822bu",
+   "usb:v13B1p0045d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "13d3:3247": [
+   "rt2800usb",
+   "usb:v13D3p3247d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13d3:3273": [
+   "rt2800usb",
+   "usb:v13D3p3273d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13d3:3305": [
+   "rt2800usb",
+   "usb:v13D3p3305d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13d3:3307": [
+   "rt2800usb",
+   "usb:v13D3p3307d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13d3:3321": [
+   "rt2800usb",
+   "usb:v13D3p3321d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13d3:3327": [
+   "ath9k_htc",
+   "usb:v13D3p3327d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13d3:3328": [
+   "ath9k_htc",
+   "usb:v13D3p3328d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13d3:3329": [
+   "rt2800usb",
+   "usb:v13D3p3329d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13d3:3346": [
+   "ath9k_htc",
+   "usb:v13D3p3346d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13d3:3348": [
+   "ath9k_htc",
+   "usb:v13D3p3348d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13d3:3349": [
+   "ath9k_htc",
+   "usb:v13D3p3349d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13d3:3350": [
+   "ath9k_htc",
+   "usb:v13D3p3350d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13d3:3365": [
+   "rt2800usb",
+   "usb:v13D3p3365d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13d3:3431": [
+   "mt7601u",
+   "usb:v13D3p3431d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "13d3:3434": [
+   "mt7601u",
+   "usb:v13D3p3434d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1472:0009": [
+   "rt73usb",
+   "usb:v1472p0009d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1482:3c09": [
+   "rt2800usb",
+   "usb:v1482p3C09d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:1706": [
+   "rt2500usb",
+   "usb:v148Fp1706d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:2070": [
+   "rt2800usb",
+   "usb:v148Fp2070d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:2570": [
+   "rt2500usb",
+   "usb:v148Fp2570d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:2573": [
+   "rt73usb",
+   "usb:v148Fp2573d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:2671": [
+   "rt73usb",
+   "usb:v148Fp2671d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:2770": [
+   "rt2800usb",
+   "usb:v148Fp2770d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:2870": [
+   "rt2800usb",
+   "usb:v148Fp2870d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:3070": [
+   "rt2800usb",
+   "usb:v148Fp3070d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:3071": [
+   "rt2800usb",
+   "usb:v148Fp3071d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:3072": [
+   "rt2800usb",
+   "usb:v148Fp3072d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:3370": [
+   "rt2800usb",
+   "usb:v148Fp3370d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:3572": [
+   "rt2800usb",
+   "usb:v148Fp3572d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:3573": [
+   "rt2800usb",
+   "usb:v148Fp3573d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:5370": [
+   "rt2800usb",
+   "usb:v148Fp5370d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:5372": [
+   "rt2800usb",
+   "usb:v148Fp5372d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:5572": [
+   "rt2800usb",
+   "usb:v148Fp5572d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:7601": [
+   "mt7601u",
+   "usb:v148Fp7601d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:760b": [
+   "mt7601u",
+   "usb:v148Fp760Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:760c": [
+   "mt7601u",
+   "usb:v148Fp760Cd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:760d": [
+   "mt7601u",
+   "usb:v148Fp760Dd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:7610": [
+   "mt76x0u",
+   "usb:v148Fp7610d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:761a": [
+   "mt76x0u",
+   "usb:v148Fp761Ad*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:8070": [
+   "rt2800usb",
+   "usb:v148Fp8070d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:9020": [
+   "rt2500usb",
+   "usb:v148Fp9020d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:9021": [
+   "rt73usb",
+   "usb:v148Fp9021d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "148f:f301": [
+   "rt2800usb",
+   "usb:v148FpF301d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "14b2:3c02": [
+   "rt2500usb",
+   "usb:v14B2p3C02d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "14b2:3c06": [
+   "rt2800usb",
+   "usb:v14B2p3C06d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "14b2:3c07": [
+   "rt2800usb",
+   "usb:v14B2p3C07d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "14b2:3c09": [
+   "rt2800usb",
+   "usb:v14B2p3C09d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "14b2:3c10": [
+   "rt73usb",
+   "usb:v14B2p3C10d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "14b2:3c12": [
+   "rt2800usb",
+   "usb:v14B2p3C12d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "14b2:3c22": [
+   "rt73usb",
+   "usb:v14B2p3C22d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "14b2:3c23": [
+   "rt2800usb",
+   "usb:v14B2p3C23d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "14b2:3c25": [
+   "rt2800usb",
+   "usb:v14B2p3C25d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "14b2:3c27": [
+   "rt2800usb",
+   "usb:v14B2p3C27d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "14b2:3c28": [
+   "rt2800usb",
+   "usb:v14B2p3C28d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "14b2:3c2c": [
+   "rt2800usb",
+   "usb:v14B2p3C2Cd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "157e:300e": [
+   "rt2800usb",
+   "usb:v157Ep300Ed*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "157e:3013": [
+   "rt2800usb",
+   "usb:v157Ep3013d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "15a9:0004": [
+   "rt73usb",
+   "usb:v15A9p0004d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "15a9:0006": [
+   "rt2800usb",
+   "usb:v15A9p0006d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "15a9:0012": [
+   "rt2800usb",
+   "usb:v15A9p0012d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "15c5:0008": [
+   "rt2800usb",
+   "usb:v15C5p0008d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1631:c019": [
+   "rt73usb",
+   "usb:v1631pC019d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "167b:4001": [
+   "rt2800usb",
+   "usb:v167Bp4001d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1690:0722": [
+   "rt73usb",
+   "usb:v1690p0722d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1690:0740": [
+   "rt2800usb",
+   "usb:v1690p0740d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1690:0744": [
+   "rt2800usb",
+   "usb:v1690p0744d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1690:0761": [
+   "rt2800usb",
+   "usb:v1690p0761d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1690:0764": [
+   "rt2800usb",
+   "usb:v1690p0764d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1737:0070": [
+   "rt2800usb",
+   "usb:v1737p0070d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1737:0071": [
+   "rt2800usb",
+   "usb:v1737p0071d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1737:0077": [
+   "rt2800usb",
+   "usb:v1737p0077d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1737:0078": [
+   "rt2800usb",
+   "usb:v1737p0078d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1737:0079": [
+   "rt2800usb",
+   "usb:v1737p0079d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1740:3701": [
+   "rt73usb",
+   "usb:v1740p3701d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1740:7100": [
+   "rt73usb",
+   "usb:v1740p7100d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1740:9701": [
+   "rt2800usb",
+   "usb:v1740p9701d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1740:9702": [
+   "rt2800usb",
+   "usb:v1740p9702d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1740:9703": [
+   "rt2800usb",
+   "usb:v1740p9703d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1740:9705": [
+   "rt2800usb",
+   "usb:v1740p9705d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1740:9706": [
+   "rt2800usb",
+   "usb:v1740p9706d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1740:9707": [
+   "rt2800usb",
+   "usb:v1740p9707d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1740:9708": [
+   "rt2800usb",
+   "usb:v1740p9708d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1740:9709": [
+   "rt2800usb",
+   "usb:v1740p9709d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1740:9801": [
+   "rt2800usb",
+   "usb:v1740p9801d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1761:0b05": [
+   "rt2800usb",
+   "usb:v1761p0B05d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "177f:0153": [
+   "rt2800usb",
+   "usb:v177Fp0153d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "177f:0163": [
+   "rt2800usb",
+   "usb:v177Fp0163d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "177f:0164": [
+   "rt2800usb",
+   "usb:v177Fp0164d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "177f:0165": [
+   "rt2800usb",
+   "usb:v177Fp0165d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "177f:0302": [
+   "rt2800usb",
+   "usb:v177Fp0302d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "177f:0313": [
+   "rt2800usb",
+   "usb:v177Fp0313d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "177f:0323": [
+   "rt2800usb",
+   "usb:v177Fp0323d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "177f:0324": [
+   "rt2800usb",
+   "usb:v177Fp0324d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "177f:1163": [
+   "rt2800usb",
+   "usb:v177Fp1163d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "178d:02be": [
+   "rt73usb",
+   "usb:v178Dp02BEd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "18c5:0002": [
+   "rt73usb",
+   "usb:v18C5p0002d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "18c5:0012": [
+   "rt2800usb",
+   "usb:v18C5p0012d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "18e8:6196": [
+   "rt73usb",
+   "usb:v18E8p6196d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "18e8:6229": [
+   "rt73usb",
+   "usb:v18E8p6229d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "18e8:6238": [
+   "rt73usb",
+   "usb:v18E8p6238d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1a32:0304": [
+   "rt2800usb",
+   "usb:v1A32p0304d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1b75:3070": [
+   "rt2800usb",
+   "usb:v1B75p3070d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1b75:3071": [
+   "rt2800usb",
+   "usb:v1B75p3071d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1b75:3072": [
+   "rt2800usb",
+   "usb:v1B75p3072d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1b75:7318": [
+   "rt73usb",
+   "usb:v1B75p7318d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1b75:7733": [
+   "rt2800usb",
+   "usb:v1B75p7733d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1b75:a200": [
+   "rt2800usb",
+   "usb:v1B75pA200d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1d4d:0002": [
+   "rt2800usb",
+   "usb:v1D4Dp0002d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1d4d:000c": [
+   "rt2800usb",
+   "usb:v1D4Dp000Cd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1d4d:000e": [
+   "rt2800usb",
+   "usb:v1D4Dp000Ed*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1d4d:0011": [
+   "rt2800usb",
+   "usb:v1D4Dp0011d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1eda:2012": [
+   "rt2800usb",
+   "usb:v1EDAp2012d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1eda:2210": [
+   "rt2800usb",
+   "usb:v1EDAp2210d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1eda:2310": [
+   "rt2800usb",
+   "usb:v1EDAp2310d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "1eda:2315": [
+   "ath9k_htc",
+   "usb:v1EDAp2315d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2001:330f": [
+   "antena_n",
+   "usb:v2001p330Fd*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2001:3310": [
+   "antena_n",
+   "usb:v2001p3310d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2001:3311": [
+   "antena_n",
+   "usb:v2001p3311d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2001:3317": [
+   "rt2800usb",
+   "usb:v2001p3317d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2001:3319": [
+   "antena_n",
+   "usb:v2001p3319d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2001:331b": [
+   "antena_n",
+   "usb:v2001p331Bd*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2001:331c": [
+   "rtw88_8822bu",
+   "usb:v2001p331Cd*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2001:331d": [
+   "rtw88_8821cu",
+   "usb:v2001p331Dd*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2001:331e": [
+   "rtw88_8822bu",
+   "usb:v2001p331Ed*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2001:331f": [
+   "rtw88_8822bu",
+   "usb:v2001p331Fd*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2001:3c00": [
+   "rt2500usb",
+   "usb:v2001p3C00d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2001:3c15": [
+   "rt2800usb",
+   "usb:v2001p3C15d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2001:3c17": [
+   "rt2800usb",
+   "usb:v2001p3C17d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2001:3c19": [
+   "rt2800usb",
+   "usb:v2001p3C19d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2001:3c1a": [
+   "rt2800usb",
+   "usb:v2001p3C1Ad*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2001:3c1b": [
+   "rt2800usb",
+   "usb:v2001p3C1Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2001:3c1c": [
+   "rt2800usb",
+   "usb:v2001p3C1Cd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2001:3c1d": [
+   "rt2800usb",
+   "usb:v2001p3C1Dd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2001:3c1e": [
+   "rt2800usb",
+   "usb:v2001p3C1Ed*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2001:3c1f": [
+   "rt2800usb",
+   "usb:v2001p3C1Fd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2001:3c20": [
+   "rt2800usb",
+   "usb:v2001p3C20d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2001:3c21": [
+   "rt2800usb",
+   "usb:v2001p3C21d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2001:3c22": [
+   "rt2800usb",
+   "usb:v2001p3C22d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2001:3c23": [
+   "rt2800usb",
+   "usb:v2001p3C23d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2001:3c25": [
+   "rt2800usb",
+   "usb:v2001p3C25d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2001:3d02": [
+   "mt76x0u",
+   "usb:v2001p3D02d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2001:3d04": [
+   "mt7601u",
+   "usb:v2001p3D04d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2019:5201": [
+   "rt2800usb",
+   "usb:v2019p5201d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2019:ab01": [
+   "rt73usb",
+   "usb:v2019pAB01d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2019:ab25": [
+   "rt2800usb",
+   "usb:v2019pAB25d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2019:ab31": [
+   "mt76x0u",
+   "usb:v2019pAB31d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2019:ab50": [
+   "rt73usb",
+   "usb:v2019pAB50d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2019:ed06": [
+   "rt2800usb",
+   "usb:v2019pED06d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2019:ed14": [
+   "rt2800usb",
+   "usb:v2019pED14d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2019:ed19": [
+   "rt2800usb",
+   "usb:v2019pED19d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "203d:1480": [
+   "rt2800usb",
+   "usb:v203Dp1480d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "203d:14a9": [
+   "rt2800usb",
+   "usb:v203Dp14A9d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "20b8:8888": [
+   "rt2800usb",
+   "usb:v20B8p8888d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "20f4:724a": [
+   "rt2800usb",
+   "usb:v20F4p724Ad*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "20f4:806b": [
+   "mt76x0u",
+   "usb:v20F4p806Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "20f4:808a": [
+   "rtw88_8822bu",
+   "usb:v20F4p808Ad*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2357:0105": [
+   "mt76x0u",
+   "usb:v2357p0105d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2357:0108": [
+   "antena_n",
+   "usb:v2357p0108d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2357:0109": [
+   "rtl8xxxu",
+   "usb:v2357p0109d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2357:010b": [
+   "mt76x0u",
+   "usb:v2357p010Bd*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2357:010c": [
+   "antena_n",
+   "usb:v2357p010Cd*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2357:0111": [
+   "antena_n",
+   "usb:v2357p0111d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2357:0115": [
+   "rtw88_8822bu",
+   "usb:v2357p0115d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2357:0116": [
+   "rtw88_8822bu",
+   "usb:v2357p0116d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2357:0117": [
+   "rtw88_8822bu",
+   "usb:v2357p0117d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2357:0123": [
+   "mt76x0u",
+   "usb:v2357p0123d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2357:012d": [
+   "rtw88_8822bu",
+   "usb:v2357p012Dd*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2357:012e": [
+   "rtw88_8822bu",
+   "usb:v2357p012Ed*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2357:0137": [
+   "mt76x2u",
+   "usb:v2357p0137d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2357:0138": [
+   "rtw88_8822bu",
+   "usb:v2357p0138d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2717:4106": [
+   "mt7601u",
+   "usb:v2717p4106d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "293c:5702": [
+   "mt76x0u",
+   "usb:v293Cp5702d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2955:0001": [
+   "mt7601u",
+   "usb:v2955p0001d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2955:1001": [
+   "mt7601u",
+   "usb:v2955p1001d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2955:1003": [
+   "mt7601u",
+   "usb:v2955p1003d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2a5f:1000": [
+   "mt7601u",
+   "usb:v2A5Fp1000d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "2c4e:0102": [
+   "antena_n",
+   "usb:v2C4Ep0102d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "2c4e:0103": [
+   "mt76x2u",
+   "usb:v2C4Ep0103d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "3574:6211": [
+   "mt7921u",
+   "usb:v3574p6211d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "35bc:0107": [
+   "mt7921u",
+   "usb:v35BCp0107d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "5a57:0260": [
+   "rt2500usb",
+   "usb:v5A57p0260d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "5a57:0280": [
+   "rt2800usb",
+   "usb:v5A57p0280d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "5a57:0282": [
+   "rt2800usb",
+   "usb:v5A57p0282d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "5a57:0283": [
+   "rt2800usb",
+   "usb:v5A57p0283d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "5a57:0284": [
+   "rt2800usb",
+   "usb:v5A57p0284d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "5a57:5257": [
+   "rt2800usb",
+   "usb:v5A57p5257d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "6933:5001": [
+   "rt73usb",
+   "usb:v6933p5001d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "7167:3840": [
+   "rt73usb",
+   "usb:v7167p3840d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "7392:4085": [
+   "rt2800usb",
+   "usb:v7392p4085d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "7392:7318": [
+   "rt73usb",
+   "usb:v7392p7318d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "7392:7618": [
+   "rt73usb",
+   "usb:v7392p7618d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "7392:7710": [
+   "mt7601u",
+   "usb:v7392p7710d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "7392:7711": [
+   "rt2800usb",
+   "usb:v7392p7711d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "7392:7717": [
+   "rt2800usb",
+   "usb:v7392p7717d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "7392:7718": [
+   "rt2800usb",
+   "usb:v7392p7718d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "7392:7722": [
+   "rt2800usb",
+   "usb:v7392p7722d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "7392:7733": [
+   "rt2800usb",
+   "usb:v7392p7733d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "7392:a611": [
+   "antena_n",
+   "usb:v7392pA611d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "7392:a711": [
+   "mt76x0u",
+   "usb:v7392pA711d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "7392:b722": [
+   "antena_n",
+   "usb:v7392pB722d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "7392:b811": [
+   "antena_n",
+   "usb:v7392pB811d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "7392:b822": [
+   "rtw88_8822bu",
+   "usb:v7392pB822d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "7392:c711": [
+   "mt76x0u",
+   "usb:v7392pC711d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "7392:c811": [
+   "rtw88_8821cu",
+   "usb:v7392pC811d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "7392:c822": [
+   "rtw88_8822bu",
+   "usb:v7392pC822d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "7392:d611": [
+   "rtw88_8723du",
+   "usb:v7392pD611d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "7392:d811": [
+   "rtw88_8821cu",
+   "usb:v7392pD811d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "7392:d822": [
+   "rtw88_8822bu",
+   "usb:v7392pD822d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "7392:e822": [
+   "rtw88_8822bu",
+   "usb:v7392pE822d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "7392:f822": [
+   "rtw88_8822bu",
+   "usb:v7392pF822d*dc*dsc*dp*icFFiscFFipFFin*"
+  ],
+  "8516:2070": [
+   "rt2800usb",
+   "usb:v8516p2070d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "8516:2770": [
+   "rt2800usb",
+   "usb:v8516p2770d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "8516:2870": [
+   "rt2800usb",
+   "usb:v8516p2870d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "8516:3070": [
+   "rt2800usb",
+   "usb:v8516p3070d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "8516:3071": [
+   "rt2800usb",
+   "usb:v8516p3071d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "8516:3072": [
+   "rt2800usb",
+   "usb:v8516p3072d*dc*dsc*dp*ic*isc*ip*in*"
+  ],
+  "8516:3572": [
+   "rt2800usb",
+   "usb:v8516p3572d*dc*dsc*dp*ic*isc*ip*in*"
+  ]
+ },
+ "modules": {
+  "antena_fw": {
+   "deps": [],
+   "hash": "4576e838b9cb26bd3fe945d37ae9f652f5115dd848cd89bc1bec02d93863f318",
+   "src": "1E2E54BDAC0F0D39E93B472",
+   "ver": "4.0"
+  },
+  "antena_n": {
+   "deps": [
+    "antena_fw",
+    "cfg80211",
+    "mac80211"
+   ],
+   "hash": "1b0e8671320a5f970499a5e4dfde0ae3461b4173f72b8d56d87acd1782923e39",
+   "src": "3C10EC625910A5633321622",
+   "ver": "4.0"
+  },
+  "ath": {
+   "deps": [
+    "cfg80211"
+   ],
+   "hash": "5daf37b0c40bddbe300c45008552c6c65d344e7a012d0c39f2a1671eb006ee3c",
+   "src": "FE54233A0FFB84CB1A9D643",
+   "ver": "4.0"
+  },
+  "ath9k_common": {
+   "deps": [
+    "cfg80211",
+    "ath9k_hw",
+    "ath"
+   ],
+   "hash": "e53352b0af24e76c06abdc5d36f7b15d4094e936e1474951b58d7957f523b430",
+   "src": "BCAC1BAA34668BD86821C4A",
+   "ver": "4.0"
+  },
+  "ath9k_htc": {
+   "deps": [
+    "antena_fw",
+    "mac80211",
+    "ath9k_hw",
+    "ath",
+    "ath9k_common",
+    "cfg80211",
+    "rfkill"
+   ],
+   "hash": "ac237760b2a21dbf748ba73d9828e14d0a66d09fcdb7a14e24bea5c5d32f7290",
+   "src": "936FD22A341783EF7671205",
+   "ver": "4.0"
+  },
+  "ath9k_hw": {
+   "deps": [
+    "ath"
+   ],
+   "hash": "3eba098f2e11cdfe58023aae70390b8007095a3f70c20dea78ea115c07bffbde",
+   "src": "F52EFD5B7C7995C5730A9BA",
+   "ver": "4.0"
+  },
+  "crc_itu_t": {
+   "deps": [],
+   "hash": "52243ae0537a251e6eda63bf6439defed2c6280e9b7ad73ff2da9ce76923e258",
+   "src": "8F73D058C1608C24BF32EB9",
+   "ver": "4.0"
+  },
+  "mt76": {
+   "deps": [
+    "cfg80211",
+    "mac80211"
+   ],
+   "hash": "03c753cad9e7a0968f422f2d827f70f6f918fd9d010e891ceb0ceb9475742dee",
+   "src": "A0823EED82E8BCA8930F26E",
+   "ver": "4.0"
+  },
+  "mt7601u": {
+   "deps": [
+    "mac80211",
+    "antena_fw",
+    "cfg80211"
+   ],
+   "hash": "fd2a4a9dd0c8766e020fdc6907ed0c52b1b891fe72d9a8299ad9cf544295b6ad",
+   "src": "CA64E95B10E1EC602857853",
+   "ver": "4.0"
+  },
+  "mt76_connac_lib": {
+   "deps": [
+    "mt76",
+    "mac80211",
+    "cfg80211",
+    "antena_fw"
+   ],
+   "hash": "052a1161ccdc0eff070d884ffe30ee4b1a5bf43eaa5dba58f1b2a994a3f2a4cd",
+   "src": "5A95B2EF293EC3EAEBDDED0",
+   "ver": "4.0"
+  },
+  "mt76_usb": {
+   "deps": [
+    "mt76"
+   ],
+   "hash": "4d95dcc33d3229f8db4bff1d1c9415306962920cf98c6c8c6fe253bd7fcfe742",
+   "src": "C2CE984B3E4E8A899BF2A91",
+   "ver": "4.0"
+  },
+  "mt76x02_lib": {
+   "deps": [
+    "mt76",
+    "mac80211",
+    "cfg80211"
+   ],
+   "hash": "f6839a2c8b29539c7999f86b02e72f239e9d561175bb693f5a2942e0e912cfd3",
+   "src": "EE86810CA0ED68D597FF211",
+   "ver": "4.0"
+  },
+  "mt76x02_usb": {
+   "deps": [
+    "mt76_usb",
+    "mt76",
+    "mt76x02_lib",
+    "cfg80211",
+    "mac80211"
+   ],
+   "hash": "f69a83b4e6f2eb3d7baf36bff23bcce18085c46510ff8618a24d6d6ba23ef726",
+   "src": "D06D34E0462FC6912659CD3",
+   "ver": "4.0"
+  },
+  "mt76x0_common": {
+   "deps": [
+    "mt76",
+    "mt76x02_lib",
+    "cfg80211",
+    "mac80211"
+   ],
+   "hash": "f34685a623c11523d10b269849a3228a860d22acdbf02c0b271c8a844802b0b5",
+   "src": "1EE15724DFE0E6343F729B7",
+   "ver": "4.0"
+  },
+  "mt76x0u": {
+   "deps": [
+    "mt76",
+    "mt76x02_usb",
+    "mt76_usb",
+    "mt76x0_common",
+    "mac80211",
+    "mt76x02_lib",
+    "antena_fw"
+   ],
+   "hash": "ba1db3bcf53e69b0848219f7e9d74c7e492da6a06f44d7cb9276ea3de938c9b8",
+   "src": "3C28F8D0B1A0B59A7FCA8FD",
+   "ver": "4.0"
+  },
+  "mt76x2_common": {
+   "deps": [
+    "mt76x02_lib",
+    "mt76",
+    "cfg80211"
+   ],
+   "hash": "6c750f23996b09063061898ddd6c27d569ffddc4ff18d28fa03f7e6f087c6f00",
+   "src": "4A94A45E18AA05836E6BCEA",
+   "ver": "4.0"
+  },
+  "mt76x2u": {
+   "deps": [
+    "mt76",
+    "mt76x02_usb",
+    "mt76_usb",
+    "mac80211",
+    "mt76x02_lib",
+    "mt76x2_common",
+    "antena_fw"
+   ],
+   "hash": "4aa3556758e8cc26bd7bf230974911ab089d995c96ee47c3094153bf59d9f2bf",
+   "src": "B94379D8D2B1F2522F16008",
+   "ver": "4.0"
+  },
+  "mt7921_common": {
+   "deps": [
+    "mt76",
+    "mt76_connac_lib",
+    "mt792x_lib",
+    "cfg80211",
+    "mac80211",
+    "antena_fw"
+   ],
+   "hash": "062b6b7c607705f477255b71288f3e94e06ad3ccebaa50af02e0c197161a45a8",
+   "src": "2063E4A57FBB6119397FEAA",
+   "ver": "4.0"
+  },
+  "mt7921u": {
+   "deps": [
+    "mt7921_common",
+    "mt792x_lib",
+    "mt76",
+    "mt76_usb",
+    "mt792x_usb",
+    "mt76_connac_lib"
+   ],
+   "hash": "d18b11d0391a7661a90c0449979ad45b2a29831a4fed693deda1a0e8d739815f",
+   "src": "4E11D230D9DB65225867D59",
+   "ver": "4.0"
+  },
+  "mt792x_lib": {
+   "deps": [
+    "mt76",
+    "mt76_connac_lib",
+    "mac80211",
+    "antena_fw"
+   ],
+   "hash": "20987f8dc8dcf6b4649b37794964ca5efd8a64bf5d119870870769cbbb080738",
+   "src": "F1FCC8E80F76551869B86F5",
+   "ver": "4.0"
+  },
+  "mt792x_usb": {
+   "deps": [
+    "mt76_usb",
+    "mt76"
+   ],
+   "hash": "be4b2e1ed3c166944cf2ac17f5d40e773fd6121d25291e4795e488ba3237ad7c",
+   "src": "79382185E43810E8B369CFC",
+   "ver": "4.0"
+  },
+  "rt2500usb": {
+   "deps": [
+    "rt2x00usb",
+    "rt2x00lib",
+    "mac80211"
+   ],
+   "hash": "c691f3b41e840c6b8b12403ea4b4d45baff42889569fc0d861d0a8ceaec9eab3",
+   "src": "ADBA0122076A445F968A8F9",
+   "ver": "2.3.0"
+  },
+  "rt2800lib": {
+   "deps": [
+    "rt2x00lib",
+    "mac80211"
+   ],
+   "hash": "dc11d20d00fedc7a077187953a4ba0f7368572fa36e28c7eaaf0409dec114d1d",
+   "src": "C4A7C108BE26B9366EE3D16",
+   "ver": "2.3.0"
+  },
+  "rt2800usb": {
+   "deps": [
+    "rt2x00usb",
+    "rt2800lib",
+    "rt2x00lib",
+    "mac80211"
+   ],
+   "hash": "116c0de5f2823b99cccd158f85288d3da92f7a8cd1a2ecf6bd16c62b0407d2ce",
+   "src": "03F47178C8DDF1407AB5F6C",
+   "ver": "2.3.0"
+  },
+  "rt2x00lib": {
+   "deps": [
+    "mac80211",
+    "cfg80211",
+    "rfkill",
+    "antena_fw"
+   ],
+   "hash": "070a74bf77243c1ef90c5f4830608bbca1bc55152c9cf868fae8caafd07b6e8c",
+   "src": "DFCFAC26B93402E6FA8FF18",
+   "ver": "2.3.0"
+  },
+  "rt2x00usb": {
+   "deps": [
+    "rt2x00lib",
+    "mac80211"
+   ],
+   "hash": "eb5a913c8a27a8bd79927cdf1c4799d1bc6ba93a0a867394df9ca4c78c9a7ee2",
+   "src": "67708E3B0DC0029635F7F52",
+   "ver": "2.3.0"
+  },
+  "rt73usb": {
+   "deps": [
+    "rt2x00usb",
+    "rt2x00lib",
+    "crc_itu_t",
+    "mac80211"
+   ],
+   "hash": "ed76e68fa252995a2fd0fcbe48c48e95799efbec6925bf5af0c736f38a057ecd",
+   "src": "693D404AEE31577C7FEBC92",
+   "ver": "2.3.0"
+  },
+  "rtl8xxxu": {
+   "deps": [
+    "cfg80211",
+    "mac80211"
+   ],
+   "hash": "11c23b90e73d7d57782abf69c0c1d3305181b049a7c33d1369b322b23aa71b0a",
+   "src": "80997782DC245A96A3C4EC9",
+   "ver": "3.0"
+  },
+  "rtw88_8723d": {
+   "deps": [
+    "rtw88_core"
+   ],
+   "hash": "ba323d53287622176f78c091f0ff85aac686cb15bdb24a718359eee08e0a6a9c",
+   "src": "B1FE23A90C0CBB378C4CEEE",
+   "ver": "4.0"
+  },
+  "rtw88_8723du": {
+   "deps": [
+    "rtw88_usb",
+    "rtw88_8723d"
+   ],
+   "hash": "81f7817bf555fc2acc14ae801ec98dce4e46a1eab3a61d0289a2e9e00f76329e",
+   "src": "ECEA5E5E6AD38C9C5590DBB",
+   "ver": "4.0"
+  },
+  "rtw88_8821c": {
+   "deps": [
+    "rtw88_core"
+   ],
+   "hash": "07551b3a2fddb64ae08de4a7b9082992c93567f0d1fdd444d888b8c5b3bdba27",
+   "src": "D64A0D8C83426A7D8614DBD",
+   "ver": "4.0"
+  },
+  "rtw88_8821cu": {
+   "deps": [
+    "rtw88_usb",
+    "rtw88_8821c"
+   ],
+   "hash": "46eec8629f5a0de10d9bfc13df59efe96db4a79fb0adc04923feaf731bc68726",
+   "src": "A73D305B35F1D0F778F25FC",
+   "ver": "4.0"
+  },
+  "rtw88_8822b": {
+   "deps": [
+    "rtw88_core"
+   ],
+   "hash": "2b83fd60fd4fd896e8071e1fc206ba411f1434dbe39540876e2ca02645023328",
+   "src": "354923D197C088032BDA8C0",
+   "ver": "4.0"
+  },
+  "rtw88_8822bu": {
+   "deps": [
+    "rtw88_usb",
+    "rtw88_8822b"
+   ],
+   "hash": "797205bd4c3a2d00a9a625f2dcb3af08de8aeb96bd623884d0fb721c11ef8575",
+   "src": "3EE8E59F482EA5468C097EF",
+   "ver": "4.0"
+  },
+  "rtw88_8822c": {
+   "deps": [
+    "rtw88_core"
+   ],
+   "hash": "7923d2bb32cbc848f944117912d8fa040c0703280b00155cdf4eb07d4dd2de38",
+   "src": "7874D084CE44B803C193D0A",
+   "ver": "4.0"
+  },
+  "rtw88_8822cu": {
+   "deps": [
+    "rtw88_usb",
+    "rtw88_8822c"
+   ],
+   "hash": "6366aed6ebbeea7bdb4513dd976db1e5e68ab79dedf28ae05d6c31f6a6c7ea7a",
+   "src": "C16647D9EE2A5AB4F55A535",
+   "ver": "4.0"
+  },
+  "rtw88_core": {
+   "deps": [
+    "mac80211",
+    "cfg80211",
+    "antena_fw"
+   ],
+   "hash": "371c0ef41e53b88f9f082f410b8e7c8262d7bba61923836548fbc64e316562c9",
+   "src": "A6C84A1793255661AD8F3FB",
+   "ver": "4.0"
+  },
+  "rtw88_usb": {
+   "deps": [
+    "rtw88_core",
+    "mac80211"
+   ],
+   "hash": "55a5bf0d7327a773c5b98b550132b04cc56c942380e70d7b3ba1b1251638db8c",
+   "src": "6938F7D49ACFCE9DEFA8BE7",
+   "ver": "4.0"
+  }
+ },
+ "targets": {
+  "antena_n": {
+   "base": [
+    "cfg80211",
+    "mac80211"
+   ],
+   "driver": "antena_n",
+   "images": [
+    [
+     "fw11",
+     "rtlwifi/rtl8188eufw.bin",
+     15262,
+     "2ff74315287529dec2e50eb57d6e0c97d2116f28ae166773ccdf93b6360000c4"
+    ],
+    [
+     "fw12",
+     "rtlwifi/rtl8188fufw.bin",
+     21020,
+     "e6189d6d7032b83f0ed4284629c43db66262449a866f33fd329e611239f62e1f"
+    ],
+    [
+     "fw13",
+     "rtlwifi/rtl8192eu_nic.bin",
+     32286,
+     "b15bc955fba2fc3abc093affe62c9f7284a0b84d4f13f8ce55366488dc9aad8b"
+    ],
+    [
+     "fw14",
+     "rtlwifi/rtl8192fufw.bin",
+     31136,
+     "3001f8b50176ede76d0cde20c7c7ff84ebe12331049e65e1a1a768b1d45b74de"
+    ],
+    [
+     "fw15",
+     "rtlwifi/rtl8710bufw_SMIC.bin",
+     23750,
+     "5601323d5840f81aae228545ef6a7285afefcc0979c286a296e3ec731d67177d"
+    ],
+    [
+     "fw16",
+     "rtlwifi/rtl8710bufw_UMC.bin",
+     22654,
+     "ca3701b33c715136d818fd7fc95ef851c30f2fd9d5e265781094c7234fc7da01"
+    ],
+    [
+     "fw17",
+     "rtlwifi/rtl8723aufw_A.bin",
+     22172,
+     "d63e39f41dd726b3a833e64fea44696c7b74ad595d31dcaae509b17d247f125c"
+    ],
+    [
+     "fw18",
+     "rtlwifi/rtl8723aufw_B.bin",
+     24118,
+     "850374b96076ab4b854ee9dc42ef57f9bd6b24493b74ba6b609c690d17f1c552"
+    ],
+    [
+     "fw19",
+     "rtlwifi/rtl8723aufw_B_NoBT.bin",
+     19200,
+     "a24af5491dbfa3937633049fc66576ed478dec60e7676263f00a2ce9dd22c25b"
+    ],
+    [
+     "fw20",
+     "rtlwifi/rtl8723bu_nic.bin",
+     32108,
+     "a52b5a7be4841b4b2839eddf5122b3300a3610866abe4bb3c3c9e444c8ab7969"
+    ]
+   ],
+   "label": "Realtek RTL8xxxU",
+   "order": [
+    "antena_fw",
+    "antena_n"
+   ]
+  },
+  "ath9k_htc": {
+   "base": [
+    "cfg80211",
+    "mac80211",
+    "rfkill"
+   ],
+   "driver": "ath9k_htc",
+   "images": [
+    [
+     "fw00",
+     "ath9k_htc/htc_7010-1.4.0.fw",
+     72812,
+     "737850aaf66ca13f82e0f5ca5e758f606f840c2f23c291350ab916bbf88e6f75"
+    ],
+    [
+     "fw01",
+     "ath9k_htc/htc_9271-1.4.0.fw",
+     51008,
+     "78f7d592a95b419a02fde7440f30c606fc31a871cf0ce150ced40d4857173eb0"
+    ]
+   ],
+   "label": "Atheros AR9271 / AR7010",
+   "order": [
+    "antena_fw",
+    "ath",
+    "ath9k_hw",
+    "ath9k_common",
+    "ath9k_htc"
+   ]
+  },
+  "mt7601u": {
+   "base": [
+    "cfg80211",
+    "mac80211"
+   ],
+   "driver": "mt7601u",
+   "images": [
+    [
+     "fw06",
+     "mediatek/mt7601u.bin",
+     45412,
+     "4511b1d840e22aea2bf5fdca419c91c0d94cbfb291b9ac4f8be6d9100d1a7046"
+    ]
+   ],
+   "label": "MediaTek MT7601U",
+   "order": [
+    "antena_fw",
+    "mt7601u"
+   ]
+  },
+  "mt76x0u": {
+   "base": [
+    "cfg80211",
+    "mac80211"
+   ],
+   "driver": "mt76x0u",
+   "images": [
+    [
+     "fw04",
+     "mediatek/mt7610e.bin",
+     80680,
+     "538d08c08f8fb5aa05cacf34e49aeb307e8b2dc094407fc655fbf3580c893953"
+    ],
+    [
+     "fw05",
+     "mediatek/mt7610u.bin",
+     80288,
+     "5a4268e9021bb587426ba624b425f1e660bfc82cd63b36ad3ce6fb9ce6751760"
+    ]
+   ],
+   "label": "MediaTek MT76x0U / MT7610U",
+   "order": [
+    "antena_fw",
+    "mt76",
+    "mt76_usb",
+    "mt76x02_lib",
+    "mt76x02_usb",
+    "mt76x0_common",
+    "mt76x0u"
+   ]
+  },
+  "mt76x2u": {
+   "base": [
+    "cfg80211",
+    "mac80211"
+   ],
+   "driver": "mt76x2u",
+   "images": [
+    [
+     "fw07",
+     "mediatek/mt7662.bin",
+     81908,
+     "f7e52492f58088cae50e51a54cca68e4abc5b74f7d0b6b731dbb4c04465a94b6"
+    ],
+    [
+     "fw08",
+     "mediatek/mt7662_rom_patch.bin",
+     26350,
+     "6f0e871268f6e4d99196d90d89bcc09fe493d010366260a2cfcaa5dd66095f8c"
+    ]
+   ],
+   "label": "MediaTek MT76x2U / MT7612U",
+   "order": [
+    "antena_fw",
+    "mt76",
+    "mt76_usb",
+    "mt76x02_lib",
+    "mt76x02_usb",
+    "mt76x2_common",
+    "mt76x2u"
+   ]
+  },
+  "mt7921u": {
+   "base": [
+    "cfg80211",
+    "mac80211"
+   ],
+   "driver": "mt7921u",
+   "images": [
+    [
+     "fw02",
+     "mediatek/WIFI_MT7961_patch_mcu_1_2_hdr.bin",
+     92192,
+     "9eaf4d2b07e08b5b41631cc7bb04ebc60263011d8412cd05c4786609ffbcebd1"
+    ],
+    [
+     "fw03",
+     "mediatek/WIFI_RAM_CODE_MT7961_1.bin",
+     791908,
+     "0a99736f35d4d4318d8d2fdaac550ecfee88d8b9acfef68d40bff79e22166a00"
+    ]
+   ],
+   "label": "MediaTek MT7921U",
+   "order": [
+    "antena_fw",
+    "mt76",
+    "mt76_connac_lib",
+    "mt792x_lib",
+    "mt7921_common",
+    "mt76_usb",
+    "mt792x_usb",
+    "mt7921u"
+   ]
+  },
+  "rt2500usb": {
+   "base": [
+    "cfg80211",
+    "mac80211",
+    "rfkill"
+   ],
+   "driver": "rt2500usb",
+   "images": [],
+   "label": "Ralink RT2500 USB",
+   "order": [
+    "antena_fw",
+    "rt2x00lib",
+    "rt2x00usb",
+    "rt2500usb"
+   ]
+  },
+  "rt2800usb": {
+   "base": [
+    "cfg80211",
+    "mac80211",
+    "rfkill"
+   ],
+   "driver": "rt2800usb",
+   "images": [
+    [
+     "fw09",
+     "rt2870.bin",
+     8192,
+     "251b8918391eac6415d60dca239e415aad0177e885376f2a17782e64fcbbe317"
+    ]
+   ],
+   "label": "Ralink RT2800 USB",
+   "order": [
+    "antena_fw",
+    "rt2x00lib",
+    "rt2x00usb",
+    "rt2800lib",
+    "rt2800usb"
+   ]
+  },
+  "rt73usb": {
+   "base": [
+    "cfg80211",
+    "mac80211",
+    "rfkill"
+   ],
+   "driver": "rt73usb",
+   "images": [
+    [
+     "fw10",
+     "rt73.bin",
+     2048,
+     "a57745fa55b7700ff410bc69f3630c889e46d771ac17f6c48bda1c02908116bc"
+    ]
+   ],
+   "label": "Ralink RT73 USB",
+   "order": [
+    "antena_fw",
+    "rt2x00lib",
+    "rt2x00usb",
+    "crc_itu_t",
+    "rt73usb"
+   ]
+  },
+  "rtl8xxxu": {
+   "base": [
+    "cfg80211",
+    "mac80211"
+   ],
+   "driver": "rtl8xxxu",
+   "images": [],
+   "label": "TP-Link RTL8192EU · v3 original",
+   "order": [
+    "rtl8xxxu"
+   ]
+  },
+  "rtw88_8723du": {
+   "base": [
+    "cfg80211",
+    "mac80211"
+   ],
+   "driver": "rtw_8723du",
+   "images": [
+    [
+     "fw21",
+     "rtw88/rtw8723d_fw.bin",
+     28884,
+     "9c64e079815a333a3f7b731be7cc0be65206ebc883891659dc8ff5ed36a5e2f5"
+    ]
+   ],
+   "label": "Realtek RTL8723DU",
+   "order": [
+    "antena_fw",
+    "rtw88_core",
+    "rtw88_usb",
+    "rtw88_8723d",
+    "rtw88_8723du"
+   ]
+  },
+  "rtw88_8821cu": {
+   "base": [
+    "cfg80211",
+    "mac80211"
+   ],
+   "driver": "rtw_8821cu",
+   "images": [
+    [
+     "fw22",
+     "rtw88/rtw8821c_fw.bin",
+     139472,
+     "2ef409bc418549fcf294061dd0cae1fc22fd9da79b60524950b25de18732f3f0"
+    ]
+   ],
+   "label": "Realtek RTL8821CU",
+   "order": [
+    "antena_fw",
+    "rtw88_core",
+    "rtw88_usb",
+    "rtw88_8821c",
+    "rtw88_8821cu"
+   ]
+  },
+  "rtw88_8822bu": {
+   "base": [
+    "cfg80211",
+    "mac80211"
+   ],
+   "driver": "rtw_8822bu",
+   "images": [
+    [
+     "fw23",
+     "rtw88/rtw8822b_fw.bin",
+     161240,
+     "a72da690597bfa99d8eb6fc2ab090d18d8ad92ac2befd35db1c9e3662d8d8418"
+    ]
+   ],
+   "label": "Realtek RTL8822BU",
+   "order": [
+    "antena_fw",
+    "rtw88_core",
+    "rtw88_usb",
+    "rtw88_8822b",
+    "rtw88_8822bu"
+   ]
+  },
+  "rtw88_8822cu": {
+   "base": [
+    "cfg80211",
+    "mac80211"
+   ],
+   "driver": "rtw_8822cu",
+   "images": [
+    [
+     "fw24",
+     "rtw88/rtw8822c_fw.bin",
+     202600,
+     "3deecb31210986d98cdbfb000391e08d602a6eee4ffc883969faa2b907ab03ba"
+    ],
+    [
+     "fw25",
+     "rtw88/rtw8822c_wow_fw.bin",
+     145224,
+     "6717fc6ff426a74571ac4f04cd9698fb2f356012c05c58aa64cf21ceb6b958a2"
+    ]
+   ],
+   "label": "Realtek RTL8822CU",
+   "order": [
+    "antena_fw",
+    "rtw88_core",
+    "rtw88_usb",
+    "rtw88_8822c",
+    "rtw88_8822cu"
+   ]
+  }
+ }
+}

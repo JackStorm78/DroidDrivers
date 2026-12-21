@@ -1,5 +1,7 @@
 # Android USB WiFi
 
+[![Tests](https://github.com/JackStorm78/android-usb-wifi/actions/workflows/tests.yml/badge.svg)](https://github.com/JackStorm78/android-usb-wifi/actions/workflows/tests.yml) · [GPL-2.0-only](LICENSE) · [0.1.0](CHANGELOG.md)
+
 **Find the driver behind a USB Wi-Fi adapter and check what has actually worked on Android.**
 
 [Search the catalog](https://android-usb-wifi.drawntiger64.chatgpt.site) · [Español](README.es.md) · [Field test](docs/field-test.md) · [Contribute](CONTRIBUTING.md) · [Changes](CHANGELOG.md)
@@ -48,6 +50,8 @@ An ID match is a lead. Even a matching interface alias cannot establish kernel c
 The [miro lab](lab/miro/README.md) preserves the original connection managers, USB selection logic and Linux driver sources. These are device-specific research materials. No precompiled kernel modules, firmware blobs or saved Wi-Fi profiles are distributed. Do not run experimental scripts on a daily driver.
 
 ## Help verify a second setup
+
+**Open tasks** · [Reproduce the TP-Link result](https://github.com/JackStorm78/android-usb-wifi/issues/1) · [Test composite USB interfaces](https://github.com/JackStorm78/android-usb-wifi/issues/2) · [Improve Android detection messages](https://github.com/JackStorm78/android-usb-wifi/issues/3)
 
 The most useful next result is an independent test of **2357:0109** or a different revision with a documented USB ID. Failures are useful too. [Open a hardware report](https://github.com/JackStorm78/android-usb-wifi/issues/new?template=hardware.yml) or [add a reproducible case](CONTRIBUTING.md). Never post raw network logs.
 

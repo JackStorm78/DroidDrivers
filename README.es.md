@@ -1,5 +1,7 @@
 # Android USB WiFi
 
+[![Tests](https://github.com/JackStorm78/android-usb-wifi/actions/workflows/tests.yml/badge.svg)](https://github.com/JackStorm78/android-usb-wifi/actions/workflows/tests.yml) · [GPL-2.0-only](LICENSE) · [0.1.0](CHANGELOG.md)
+
 [Buscador de adaptadores](https://android-usb-wifi.drawntiger64.chatgpt.site) · [English](README.md) · [Prueba física](docs/field-test.md) · [Cómo colaborar](CONTRIBUTING.md) · [Avances](CHANGELOG.md)
 
 El Wi-Fi interno de un teléfono fallaba. Con un adaptador TP-Link por OTG logramos que Android se conectara a la red y usara el USB como conexión principal. Este proyecto conserva el trabajo de ANTENA y permite averiguar qué controlador corresponde a cada adaptador.
@@ -31,6 +33,8 @@ Hay **539 identificadores USB y 14 controladores** en el [catálogo](catalog.tsv
 El [laboratorio](lab/miro/README.md) conserva el código de conexión, la selección de adaptador y las fuentes de los controladores. El gestor v4, los demás adaptadores y la banda de 5 GHz siguen pendientes de pruebas físicas. El paquete público no incluye módulos compilados, firmware ni redes guardadas. Evita ejecutar los prototipos en tu teléfono de uso diario.
 
 ## Cómo ayudar
+
+**Tareas abiertas** · [Repetir la prueba del TP-Link](https://github.com/JackStorm78/android-usb-wifi/issues/1) · [Probar interfaces USB compuestas](https://github.com/JackStorm78/android-usb-wifi/issues/2) · [Mejorar la detección en Android](https://github.com/JackStorm78/android-usb-wifi/issues/3)
 
 [Documenta tu adaptador](https://github.com/JackStorm78/android-usb-wifi/issues/new?template=hardware.yml), incluso si solo lograste detectarlo. Puedes escribir en español. Omite nombres de red, direcciones, números de serie y claves. Para enviar una mejora consulta la [guía de contribución](CONTRIBUTING.md).
 
